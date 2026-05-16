@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Speakers Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff9800;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d') no-repeat center/cover;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .speakers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    button {
+      background: #ff9800;
+      border: none;
+      padding: 10px 20px;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: #e68900;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Global Speakers Hub</h1>
+  <p>Inspiring Minds Across the World</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#speakers">Speakers</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>Empower. Inspire. Transform.</h1>
+  <p>Connect with the world’s top motivational speakers</p>
+  <button>Explore Speakers</button>
+</section>
+
+<section id="speakers" class="container">
+  <h2>Featured Speakers</h2>
+  <div class="speakers">
+    
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Speaker">
+      <h3>John Carter</h3>
+      <p>Leadership & Success Coach</p>
+    </div>
+
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Speaker">
+      <h3>Sarah Lee</h3>
+      <p>Mindset & Motivation Expert</p>
+    </div>
+
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/men/76.jpg" alt="Speaker">
+      <h3>David Kumar</h3>
+      <p>Entrepreneur & Life Strategist</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="about" class="container">
+  <h2>About Us</h2>
+  <p>
+    Global Speakers Hub connects audiences with world-class motivational speakers, 
+    coaches, and thought leaders. Our mission is to inspire change and growth across the globe.
+  </p>
+</section>
+
+<section id="contact" class="container">
+  <h2>Contact Us</h2>
+  <p>Email: contact@globalspeakers.com</p>
+  <p>Phone: +65 12345 67890</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Global Speakers Hub | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
